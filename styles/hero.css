@@ -4,8 +4,13 @@ section.hero {
   padding: 8.968rem 2rem;
   margin-inline: auto; /*deixa todo o conteúdo centralizado quando aumento ou diminuo a tela*/
 
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+
   & h1 {
-    max-width: 43.5rem;
+    max-width: 100%;
+    width: 43.5rem;
   }
 
   & h1 div {
@@ -33,7 +38,7 @@ section.hero {
     /* border: 1px solid red; */
     display: block;
 
-    animation: slideUp 6s infinite ease;
+    animation: slideUp 6s 2s infinite ease;
   }
 
   /* buttons */
@@ -47,33 +52,107 @@ section.hero {
     display: flex;
     align-items: center;
     gap: .75rem;
-
+  
     border-radius: 5rem;
 
     transition: scale 350ms; /*quando se passa o mouse o botão é enfatizado suavemente*/
-
+  
     &.buy {
       padding: 1.5rem 3rem;
       background-color: var(--snitap-sun);
     }
-
+    
     &.play span {
       display: flex;
       padding: 1.5rem;
       border-radius: 50%;
       background-color: var(--background);
     }
+    
     &:hover {
-      scale: 1.1; /* botão é enfatizadp quando se passa o mouse por cima
+      scale: 1.1; /* botão é enfatizadp quando se passa o mouse por cima*/
+    }
+  
+     & .shadow {
+      box-shadow: 
+      0 2px 5px rgb(0 0 0/ .1),
+      0 9px 9px rgb(0 0 0/ .09),
+      0 20px 12px rgb(0 0 0/ .05),
+      0 36px 15px rgb(0 0 0/ .01);
     }
   }
-  
-  & .shadow {
-    box-shadow: 
-    0 2px 5px rgb(0 0 0/ .1),
-    0 9px 9px rgb(0 0 0/ .09),
-    0 20px 12px rgb(0 0 0/ .05),
-    0 36px 15px rgb(0 0 0/ .01);
+
+  /* patins */
+  /* & > div:nth-child(3) {
+    display: block;
+    width: 100%;
+    max-width: 30.5rem;
+    height: 30.5rem;
+  } */
+
+  & .content {
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    position: relative;
+  }
+
+  & .content img {
+    width: 30.5rem;
+    height: 30.5rem;
+    object-fit: contain;
+    position: absolute;
+  }
+
+  & .content img[src*="Ellipse"] {
+    width: 90%;
+    /* top: 3%; */
+    left: 8%;
+
+    transform: translateX(200%);
+    animation: slideIn 3s 200ms ease forwards;
+  }
+
+  & img[src*="patins"] {
+    z-index: 1;
+
+    transform: translateX(200%);
+    animation: slideIn 3s  forwards;
+  }
+
+  & img[src*="Stars 1"] {
+    z-index: 0;
+    max-width: 5.5rem;
+    position: absolute;
+    top: -450%;
+    right: 75%;
+
+    transform: translateX(600%);
+    animation: slideIn 3s 500ms forwards;
+  }
+
+  & img[src*="Stars 2"] {
+    z-index: 0;
+    width: 2.5rem;
+    height: 3.75rem;
+    position: absolute;
+    top: 80%;
+    left: 93%;
+
+    transform: translateX(160%);
+    animation: slideIn 1s 800ms ease both;
+  }
+}
+
+@keyframes slideIn {
+  50% {
+    transform: translateX(-20%);
+  }
+
+  100% {
+    transform: translateX(0);
   }
 }
 
