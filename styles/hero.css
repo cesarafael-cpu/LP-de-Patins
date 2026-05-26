@@ -116,7 +116,7 @@ section.hero {
   }
 
   & img[src*="patins"] {
-    z-index: 1;
+    z-index: 1; 
 
     transform: translateX(200%);
     animation: slideIn 3s  forwards;
