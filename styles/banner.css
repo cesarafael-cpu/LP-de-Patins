@@ -28,7 +28,7 @@ overflow: hidden; /* esconde o que ultrapassar a largura do banner */
     display: flex;
     gap: 1.5rem;
 
-    animation: rolling 30s linear infinite;
+    animation: rolling 60s linear infinite;
   }
 
   .rolling img {

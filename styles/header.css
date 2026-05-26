@@ -14,7 +14,7 @@ img {
   width: 2rem;
   height: 2rem;
 
-  transition: transform 500ms; /* Faz a imagem girar suavemente quando o mouse passar por cima */
+  transition: transform 350ms; /* Faz a imagem girar suavemente quando o mouse passar por cima */
 }
 
 img[src*="logo"]:hover { 
