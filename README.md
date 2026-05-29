@@ -1,3 +1,7 @@
+<img width="786" height="588" alt="Captura de tela 2026-05-27 193431" src="https://github.com/user-attachments/assets/b34b6506-945a-4590-be65-afb5f2a4a8c6" />
+
+
+
 # 🛼 Landing Page de Patins
 
 Uma landing page moderna, responsiva e animada desenvolvida com HTML e CSS puro.
